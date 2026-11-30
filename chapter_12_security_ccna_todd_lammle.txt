@@ -1,0 +1,38 @@
+Sort these from most close to the cpu to most far form the cpu
+Give the acronym and short definition for each
+Save all the commands for the end and let me know what they do
+With the commands do them from most close to the cpu to most far from the cpu as well
+
+ACL
+Named ACL
+Numbered ACL
+Perimeter Router
+Firewall
+Internal Router
+Standard Access Lists 
+Extended Access Lists
+Named Access Lists
+Inbound Access Lists
+Outbound Access Lists 
+Dos
+IDS
+IPS
+ASA
+Smurf Attacks
+TCP SYN attacks
+IPX SAP
+MPLS
+DECnet
+VTY
+Sequence Numbers
+
+
+
+
+Corp(config)access-list ?
+Corp(config)access-list 10 ?
+Corp(config)#access-list 10 deny host 172.16.30.2
+Lab_A(config-if)ip access-group 10 out 
+Cop(config)#access-list 110 deny tcp any host 172.16.30.2 eq 23 log
+Cop(config)#access-list 110 permit ip any any 
+Cop(config)#access-group 110 in

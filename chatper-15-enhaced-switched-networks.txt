@@ -1,0 +1,21 @@
+DEC = Digital Equipment Corporation
+STP = Spanning Tree Protocol
+IEEE
+802.1d
+802.1w
+ICND1
+S1(config)#vlan ?
+VTP
+DTP
+
+
+#show interface trunk
+#show interface fastEthernet 0/15 switchport
+(config-if)switchport ?
+#show vlan
+(config)#int range f0/15-18
+(config-if-range)#switchport trunk encapsulation dot1q
+(config-if-range)#switchport mode trunk
+(config-if-range)#do sh int f0/15 swtichport
+(config-if-range)#do sh int trunk
+

@@ -1,0 +1,64 @@
+IOS
+auxiliary port
+out of band
+in band
+isr
+post
+ram
+nvram
+eeprom
+>enable
+#disable
+>logout
+#config t
+#interface fastEthernet 0/1
+config#line console 0
+config#ip access-list standard BitBudha
+#show history 
+#show terminal
+#terminal history size
+dram
+Administrative Configurations 
+#hostname
+#banner
+SDM
+VTY
+TACACS
+#enable secret 
+Logging syncronus 
+config line#line vty 0 15
+config line#no login
+#service password-encryption
+MIS Manager
+CSU/DSU
+DCE
+DTE
+T1
+#copy running-config ?
+#erase start
+#reload
+ICND2
+#terminal monitor 
+#show interface ?
+Keep alive framing message problem
+
+Interface Error Counters 
+No Buffer
+Ignored
+Runts
+Giants 
+Input Errors
+CRC
+Frame
+Packet Output
+Output Error
+Collisions
+Late Collisions 
+
+#show interface 
+#show ip interface
+#show ip int brief
+#show protocols
+#show controllers 
+#show clock
+config-line#exec-timeout
