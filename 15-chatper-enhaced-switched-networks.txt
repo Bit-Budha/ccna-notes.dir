@@ -7,12 +7,18 @@ D
 D
 ICND1
 S1(config)#vlan ?
+CDP
 VTP
+VTP Server
 DTP
+ATM LANE 
+FDDI
+
 
 #show interface trunk
 #show interface fastEthernet 0/15 switchport
 #show vlan
+#sh int trunk
 
 (config-if)switchport ?
 (config-if)switchport mode access 
@@ -20,6 +26,11 @@ DTP
 (config-if)switchport mode dynamic desirable
 (config-if)switchport mode trunk
 (config-if)switchport nonegotiate
+(config-if)switchport trunk allowed vlan 4,6,12,15 
+(config-if)switchport trunk allowed vlan remove 4
+(config-if)switchport trunk allowed vlan allowed
+(config-if)switchport trunk native vlan ?
+(config-if)no switchport trunk native vlan 
 
 (config)#int range f0/15-18
 (config-if-range)#switchport trunk encapsulation dot1q
@@ -31,4 +42,4 @@ https://pingmynetwork.com/network/ccna-200-301/plug-in-a-new-pc
 https://www.9tut.com/topics/ccna-knowledge
 
 
-
+But is everything really up to date thought? 
