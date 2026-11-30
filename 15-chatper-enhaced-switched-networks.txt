@@ -1,0 +1,34 @@
+DEC = Digital Equipment Corporation
+STP = Spanning Tree Protocol
+IEEE
+802.1d
+802.1w
+D
+D
+ICND1
+S1(config)#vlan ?
+VTP
+DTP
+
+#show interface trunk
+#show interface fastEthernet 0/15 switchport
+#show vlan
+
+(config-if)switchport ?
+(config-if)switchport mode access 
+(config-if)switchport mode dynamic duo
+(config-if)switchport mode dynamic desirable
+(config-if)switchport mode trunk
+(config-if)switchport nonegotiate
+
+(config)#int range f0/15-18
+(config-if-range)#switchport trunk encapsulation dot1q
+(config-if-range)#switchport mode trunk
+(config-if-range)#do sh int f0/15 swtichport
+(config-if-range)#do sh int trunk
+
+https://pingmynetwork.com/network/ccna-200-301/plug-in-a-new-pc
+https://www.9tut.com/topics/ccna-knowledge
+
+
+
