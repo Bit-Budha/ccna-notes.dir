@@ -1,0 +1,15 @@
+These are commands that I found very useful to use on my routers and swithces.
+
+
+-------------
+These blacok of commands help the routers and swtiches not timeout so you don't have to keep seeing that 
+"Press RETURN to get started"
+
+enable
+configure terminal
+line console 0
+ exec-timeout 0 0
+ logging synchronous
+end
+write memory
+--------------------
