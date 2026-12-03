@@ -13,6 +13,40 @@ VTP Server
 DTP
 ATM LANE 
 FDDI
+vtp version 2 Token Ring Support
+vtp version 2 TLV Unrecongized Type Length Value
+vtp version 2 Version Dependent Transparent Mode
+vtp version 2 Consistnecy Checks 
+STP = Spanning Tree Protocol 
+Broacast Storms 
+Multiple Frame Copies
+MAC Table Trashing
+Root Bridge
+Root Port
+BPDU = Bridge Protocol Data Unit 
+Bridge ID
+Port Cost
+Path Cost
+
+Root Port
+Designated Port
+Forwarding Port
+Blocked Port
+Alternate Port
+Backup Port
+
+
+STP Disabled 
+STP Blocking
+STP Listening
+STP Learning 
+STP Forwarding
+
+STP Convergence 
+
+
+
+
 
 
 
@@ -20,6 +54,15 @@ FDDI
 #show interface fastEthernet 0/15 switchport
 #show vlan
 #sh int trunk
+#show vtp password
+#show vtp status
+
+
+(config)vtp mode server
+(config)vtp domain Lammle	
+(config)vtp password todd
+(config)
+
 
 (config-if)switchport ?
 (config-if)switchport mode access 
