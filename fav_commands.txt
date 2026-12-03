@@ -13,3 +13,9 @@ line console 0
 end
 write memory
 --------------------
+#terminal length 10
+
+Do this if the router or swtich is scolling down to much
+and you want to be able to see the output in small bytes 
+
+------------------

@@ -8,11 +8,12 @@ D
 ICND1
 S1(config)#vlan ?
 CDP
-VTP
+VTP = Vlan Trunking Protocol 
 VTP Server
 DTP
 ATM LANE 
 FDDI
+
 
 
 #show interface trunk
@@ -31,12 +32,18 @@ FDDI
 (config-if)switchport trunk allowed vlan allowed
 (config-if)switchport trunk native vlan ?
 (config-if)no switchport trunk native vlan 
+(config-if)switchport trunk ?
+(config-if)switchport trunk pruning ?
+
+
 
 (config)#int range f0/15-18
 (config-if-range)#switchport trunk encapsulation dot1q
 (config-if-range)#switchport mode trunk
 (config-if-range)#do sh int f0/15 swtichport
 (config-if-range)#do sh int trunk
+
+
 
 https://pingmynetwork.com/network/ccna-200-301/plug-in-a-new-pc
 https://www.9tut.com/topics/ccna-knowledge
