@@ -1,26 +1,33 @@
-DEC = Digital Equipment Corporation
+Author: Todd Lammele
+Book:   CCNA Routing and Switching Complete Study Guide Second Edition 2016
+-----------------------------------------------------------------------------
+
+
+DEC = Digital Equipment Corporation = They crated the orginal version of STP
 STP = Spanning Tree Protocol
-IEEE
-802.1d
-802.1w
-D
-D
+IEEE = Internet Electrical Engineering ??? = They created their own version of STP
+802.1d = STP = Spnning Tree Protocol From IEEE
+802.1w =
 ICND1
-S1(config)#vlan ?
 CDP
+Remember that VLAN 1 is the native and managment VLAN by Default
+VLANs abobe 1005 are 1005 are extended VLANs
 VTP = Vlan Trunking Protocol 
 VTP Server
 DTP
 ATM LANE 
 FDDI
+
 vtp version 2 Token Ring Support
 vtp version 2 TLV Unrecongized Type Length Value
 vtp version 2 Version Dependent Transparent Mode
 vtp version 2 Consistnecy Checks 
+
 STP = Spanning Tree Protocol 
 Broacast Storms 
 Multiple Frame Copies
 MAC Table Trashing
+
 Root Bridge
 Root Port
 BPDU = Bridge Protocol Data Unit 
@@ -42,41 +49,78 @@ STP Listening
 STP Learning 
 STP Forwarding
 
-STP Convergence 
+802.1d State/STP           802.1w State/RSTP
+Disabled             =     Discarded 
+Blocking             =     Discarded
+Listening            =     Discarded 
+Learning             =     Learning
+Forwarding           =     Forwarding
 
 
 
 
+STP Convergence = when all ports on bridges and swithces have trasitioned to forwarding or blocking modes
+
+Link Cost
+Port Cost = Speed of the link
+Path Cost = Sum of various port cost to the root brdgige 
+
+Path Cost = root bridge + port cost + port cost.
+
+STP Link Costs 
+Speed          Cost
+10 Mb/s        100	 
+100 Mb/s       19
+1000 Mb/s      4
+10,000 Mb/s    2
+
+The default switch priority for IEEE STP is 32,768
+The lower priority switch becomes the root bridge
+If multiple swithces have the same priority they combine
+the mac address with the priority and the one with the lowest mac 
+becomes the root bridge 
+
+BPDUs are sent out every 2 seconds 
+
+Types of Spanning-tree protocols 
+IEEE 802.1d = Orginal STP = CST = Common Spanning Tree = Slow but requieres less resources
+PVST+ = Per-VLAN Spnning Tree+ = Cisco propritary enhacnment of STP, lets you have 2 root bridfes, needs more resrouces
+RSTP = IEEE 802.1w = Rapid Spaning Tree Protocol = Enhacned BPDU exahcnge, needs more resources than STP, less than PVST+
+802.1s = MSTP = Cisco propriety, STP on top of STP
+Rapid PVST+ = Cisco's combination of RSTP and PVST+ that has fast convergence and traffic but requires the most resrouces
+
+
+All of the Cisco proprietary extensions were created to imporve convergence times, which is 50 seconds b default 
 
 
 
 #show interface trunk
 #show interface fastEthernet 0/15 switchport
 #show vlan
-#sh int trunk
+#show int trunk
 #show vtp password
 #show vtp status
 
 
-(config)vtp mode server
-(config)vtp domain Lammle	
-(config)vtp password todd
-(config)
+(config)#vlan ?
+(config)#vtp mode server
+(config)#vtp domain Lammle	
+(config)#vtp password todd
 
 
-(config-if)switchport ?
-(config-if)switchport mode access 
-(config-if)switchport mode dynamic duo
-(config-if)switchport mode dynamic desirable
-(config-if)switchport mode trunk
-(config-if)switchport nonegotiate
-(config-if)switchport trunk allowed vlan 4,6,12,15 
-(config-if)switchport trunk allowed vlan remove 4
-(config-if)switchport trunk allowed vlan allowed
-(config-if)switchport trunk native vlan ?
-(config-if)no switchport trunk native vlan 
-(config-if)switchport trunk ?
-(config-if)switchport trunk pruning ?
+(config-if)#switchport ?
+(config-if)#jswitchport mode access 
+(config-if)#switchport mode dynamic duo
+(config-if)#switchport mode dynamic desirable
+(config-if)#switchport mode trunk
+(config-if)#switchport nonegotiate
+(config-if)#switchport trunk allowed vlan 4,6,12,15 
+(config-if)#switchport trunk allowed vlan remove 4
+(config-if)#switchport trunk allowed vlan allowed
+(config-if)#switchport trunk native vlan ?
+(config-if)#no switchport trunk native vlan 
+(config-if)#switchport trunk ?
+(config-if)#switchport trunk pruning ?
 
 
 
@@ -92,4 +136,11 @@ https://pingmynetwork.com/network/ccna-200-301/plug-in-a-new-pc
 https://www.9tut.com/topics/ccna-knowledge
 
 
-But is everything really up to date thought? 
+---------------------------------------------------------
+Questions to ask AI When I'm done with the Chapter
+
+What programming languages did they use for STP, PVST+, RSTP, MSTP, and Rapid PVST+?
+
+What distro of Linux is most close to Cisco IOS?
+
+Kilo, Mega, Giga, Tera number of bits?
