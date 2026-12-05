@@ -1,0 +1,10 @@
+VNC = Virtual Network 
+VoIP = Voice Over IP = Allows voice and video signals over internet protocol 
+
+HA = High availability = When one computer fails and the other takes over
+Parallel Processing = When computers can process data at the same time.
+
+Logical IP
+NIC Physical MAC
+
+
