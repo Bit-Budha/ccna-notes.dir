@@ -1,8 +1,6 @@
 Author: Todd Lammele
 Book:   CCNA Routing and Switching Complete Study Guide Second Edition 2016
 --------------------------------------------------------------
-
-
 DEC = Digital Equipment Corporation = They crated the orginal version of STP
 STP = Spanning Tree Protocol
 IEEE = Internet Electrical Engineering ??? = They created their own version of STP
@@ -42,7 +40,6 @@ Blocked Port
 Alternate Port
 Backup Port
 
-
 STP Disabled 
 STP Blocking
 STP Listening
@@ -55,9 +52,6 @@ Blocking             =     Discarded
 Listening            =     Discarded 
 Learning             =     Learning
 Forwarding           =     Forwarding
-
-
-
 
 STP Convergence = when all ports on bridges and swithces have trasitioned to forwarding or blocking modes
 
@@ -94,7 +88,16 @@ All of the Cisco proprietary extensions were created to imporve convergence time
 
 PortFast = Helps port transition from blcoking to forwarding immediately
 
+BPDU Guard = Bridge Protocol Data Unit Guard = It shut down a switchport into err-disabled it is used on acccess ports meant for
+PCs and prevents unauthorized switches that can mess up STP.
 
+
+Port Channeling = Combining 2-8 Ethernet ports logically between two switches 
+EtherChannel = Cisco proprietary term for port channeling 
+PAgP = Port Aggregation Protocol = Cisco's protocol for automatic EtherChannel
+IEEE 802.3ad = LACP = Link Aggregation Protocol = nonproprietary version of PAgP
+
+ 
 #show interface trunk
 #show interface fastEthernet 0/15 switchport
 #show vlan
@@ -104,6 +107,10 @@ PortFast = Helps port transition from blcoking to forwarding immediately
 #show spanning-tree
 #show cdp neighbor
 #show spanning-tree summary
+#show interface f0/15 swtichport
+#show interface trunk
+#show etherchannel port-channel
+#show etherchannel summary
 
 
 (config)#vlan ?
@@ -113,9 +120,12 @@ PortFast = Helps port transition from blcoking to forwarding immediately
 (config)#spanning-tree vlan 2 priority ?
 (config)#spanning-tree portfast ?
 (config)#int range gi0/1 - 2 = This selects multiple ports 
+(config)#spanning-tree portfast bpduguard default 
+(config)#int range f0/15-18
+(config)#int port-channel 1 = To select port channel 
 
 (config-if)#switchport ?
-(config-if)#jswitchport mode access 
+(config-if)#switchport mode access 
 (config-if)#switchport mode dynamic duo
 (config-if)#switchport mode dynamic desirable
 (config-if)#switchport mode trunk
@@ -129,23 +139,18 @@ PortFast = Helps port transition from blcoking to forwarding immediately
 (config-if)#switchport trunk pruning ?
 (config-if)#spanning-tree portfast ?
 (config-if)#spanning-tree portfast = To set portfast on the port 
+(config-if)#spanning-tree bpduguard enable 
 
-
-
-(config)#int range f0/15-18
 (config-if-range)#switchport trunk encapsulation dot1q
 (config-if-range)#switchport mode trunk
-(config-if-range)#do sh int f0/15 swtichport
-(config-if-range)#do sh int trunk
+(config-if-range)#channel-group 1 mode ?
 
 
-
+------------Links--------------------------------------------
 https://pingmynetwork.com/network/ccna-200-301/plug-in-a-new-pc
 https://www.9tut.com/topics/ccna-knowledge
 
-
----------------------------------------------------------
-Questions to ask AI When I'm done with the Chapter
+--------------------Questions to ask AI When I'm done with the Chapter------------------
 
 What programming languages did they use for STP, PVST+, RSTP, MSTP, and Rapid PVST+?
 
