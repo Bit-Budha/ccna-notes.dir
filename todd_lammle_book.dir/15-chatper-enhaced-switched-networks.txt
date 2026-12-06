@@ -1,6 +1,6 @@
 Author: Todd Lammele
 Book:   CCNA Routing and Switching Complete Study Guide Second Edition 2016
------------------------------------------------------------------------------
+--------------------------------------------------------------
 
 
 DEC = Digital Equipment Corporation = They crated the orginal version of STP
@@ -92,6 +92,7 @@ Rapid PVST+ = Cisco's combination of RSTP and PVST+ that has fast convergence an
 
 All of the Cisco proprietary extensions were created to imporve convergence times, which is 50 seconds b default 
 
+PortFast = Helps port transition from blcoking to forwarding immediately
 
 
 #show interface trunk
@@ -100,13 +101,18 @@ All of the Cisco proprietary extensions were created to imporve convergence time
 #show int trunk
 #show vtp password
 #show vtp status
+#show spanning-tree
+#show cdp neighbor
+#show spanning-tree summary
 
 
 (config)#vlan ?
 (config)#vtp mode server
 (config)#vtp domain Lammle	
 (config)#vtp password todd
-
+(config)#spanning-tree vlan 2 priority ?
+(config)#spanning-tree portfast ?
+(config)#int range gi0/1 - 2 = This selects multiple ports 
 
 (config-if)#switchport ?
 (config-if)#jswitchport mode access 
@@ -121,6 +127,8 @@ All of the Cisco proprietary extensions were created to imporve convergence time
 (config-if)#no switchport trunk native vlan 
 (config-if)#switchport trunk ?
 (config-if)#switchport trunk pruning ?
+(config-if)#spanning-tree portfast ?
+(config-if)#spanning-tree portfast = To set portfast on the port 
 
 
 
