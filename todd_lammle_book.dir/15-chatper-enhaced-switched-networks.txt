@@ -152,3 +152,5 @@ What programming languages did they use for STP, PVST+, RSTP, MSTP, and Rapid PV
 What distro of Linux is most close to Cisco IOS?
 
 Kilo, Mega, Giga, Tera number of bits?
+
+Just got cloned this repo to my windows laptop so I can make edits on here as well, going to test pushing now.
