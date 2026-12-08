@@ -1,10 +1,40 @@
 AAA
-RADIUS
-TACACS+
-SNMP
-NMS
+IETF = Internet Engineer Task Force
+RADIUS = Remote Authentication Dial-In User Service = Security system by IETF that uses UDP
+TACACS+ = Terminal Access Contoller Access Control System = Cisco propritary, like RADIUS, uses TCP
+SNMP = Simple Network Managment Protocol
+NMS = Network Managment Systems 
+MIB = Managment Information Base
+1998 year RFC 1065 
 Port Security
 DHCP Snooping
-DAI
+DAI = Dynamic ARP Inspection = Stops ARP Poisoning 
 DHCP
+Identity-based networking
+Client/Supplicant = Runs on 802.1x complaint clients 
+Authenticator = Normally a swtich, proxy between client and authentication 
+Authentication Server (RADIUS) = Authenticates client before making available any services 
+
+
+
+(config)# aaa new-model
+(config)#username Todd password Lammle
+(config)#radius server SecureLogin
+(config)#aaa group server radius MyRadiusGroup
+(config)#aaa authentication login default group MyRadiusGroup local
+(config)#radius server SecureLoginTACACS+
+(config)#aaa group server radius MyTACACS+Group
+(config) aaa authentication login default group MyTACACS+Group local
+
+
+(config-radius-server)#address ipv4 10.10.10.254
+(config-radius-server)#key MyRadiusPassword
+
+
+
+(config-sg-radius)#server name SecureLogin
+(config-sg-radius)#sever name SecureLoginTACACS+
+
+
+
 
