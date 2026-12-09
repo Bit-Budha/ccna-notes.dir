@@ -3,8 +3,7 @@ IETF = Internet Engineer Task Force
 RADIUS = Remote Authentication Dial-In User Service = Security system by IETF that uses UDP
 TACACS+ = Terminal Access Contoller Access Control System = Cisco propritary, like RADIUS, uses TCP
 SNMP = Simple Network Managment Protocol
-NMS = Network Managment Systems 
-MIB = Managment Information Base
+NMS = Network Managment Systems = Can graph the statistics
 1998 year RFC 1065 
 Port Security
 DHCP Snooping
@@ -14,6 +13,20 @@ Identity-based networking
 Client/Supplicant = Runs on 802.1x complaint clients 
 Authenticator = Normally a swtich, proxy between client and authentication 
 Authentication Server (RADIUS) = Authenticates client before making available any services 
+Set messages 
+SNMPv1 = Supports plaintext authentication with community strings and uses only UDP
+SNMPv2c = more detail than v1 with GET BULK and INFORM, not more secure than v1
+SNMPv3 = Uses TCP, stron Encryption with MD5, SHA, DES, and DES-256
+OID = Organizational IDs
+MIB = Managment Information Base = A collection of information that can be accessed via SNMP
+
+SNMP Operations 
+GET = Get the 
+SET
+WALK
+TRAP
+INFORM
+
 
 
 
