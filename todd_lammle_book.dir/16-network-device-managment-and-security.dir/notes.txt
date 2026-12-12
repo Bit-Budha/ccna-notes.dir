@@ -82,5 +82,12 @@ HSRP Interface Tracking = Routers track interfaces, default priority 100, high n
 (config-std-nacl)#permit host 192.168.10.254
 
 
+Configuting and verifiying HSRP
+(config-if)#standby ?
+(config-if)#standby 1 ip 10.1.1.10
+(config-if)#standby 1 name HSRP_Test
+(config-if)#standby 1 priority ?
+(config-if)#s
+(config-if)#
 
 
