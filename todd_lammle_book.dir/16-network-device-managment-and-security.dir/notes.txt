@@ -21,14 +21,37 @@ OID = Organizational IDs
 MIB = Managment Information Base = A collection of information that can be accessed via SNMP
 
 SNMP Operations 
-GET = Get the 
-SET
-WALK
-TRAP
-INFORM
+GET    = Get operation is used to get information from teh MIB to an SNMP agent.
+SET    = This operation is used to get information to the MIB from an SNMP manager.
+WALK   = This operation is used to list information from succesive MIB obects within a specified MIB
+TRAP   = This opeartions is used b the SNMP agent to send a trigered piece of information to the SNMP manager
+INFORM = This operation is the same as a trap, but it adds and acknowlegment that a trap does not provide
 
+FHRP = First Hop Redundancy Protocol = Making two physical routers appear like one virtual one.
+HSRP = Hot Standby Router Protocol = Cisco propriteary protocol that helps you connect 2+ routers
+VRRP = Virtual Router Redundancy Protocol = Open standard, provides redundancy, almost identical 2HSRP
+GLBP = Gateway Load Balancing Protocl = 4 routers, redundancy, load balacing, round robin algorithem
 
+Group Roles
+Virutal Router = A sepearte MAC and IP Address that communicates with the Active Router
+Active Router  = Physical router that recieves data data sent to the virtual addres and 
+Standby Router = The backup to the active router, monitors status of the HSRP group and takes resonsability if needed
+Outher Routers = Don't take primary roles, monitor hello packets, forward data that is for their specific ip
 
+Virtual MAC
+HSRP MAC
+
+HSRP Timers = How HSRP routers communicate
+HSRP Hello Timer = 3 seconds, interval that the routers send hello messages, helps find router role
+HSRP Hold timer = 10 second interval that the stanby router uses to see if the active router is online
+HSRP Active timer = Monitors active router resets when standy routers recieve hello packets
+HSRP Standby timer = Monitors standby rotuer, resets when the standby group recieves hello packets
+
+Read and Write Options
+Read-Only = Gives authorized managment stations read access to all subjects
+Read-Write = Gives authorized managment stat 
+
+HSRP Interface Tracking = Routers track interfaces, default priority 100, high number = high PRI, interface down = decremnet
 
 (config)# aaa new-model
 (config)#username Todd password Lammle
@@ -37,16 +60,26 @@ INFORM
 (config)#aaa authentication login default group MyRadiusGroup local
 (config)#radius server SecureLoginTACACS+
 (config)#aaa group server radius MyTACACS+Group
-(config) aaa authentication login default group MyTACACS+Group local
+(config)#aaa authentication login default group MyTACACS+Group local
+(config#snmp-server host 1.2.3.4
+(config)#snmp-server community ?
+(config)#snmp-server community Todd ?
+(config)#snmp-server commuunity Todd rw
+(config)#snmp-server location Boulder
+(config)#snmp-server contact Todd Lammle
+(config)#ip access-list standard Proect_NMS_Station
+(config)#snmp-server community Todd Protect_NMS_Station rw
+
+(config-if)Standby 1 timers msec 200 msec 700 = To configure HSRP hello timer
 
 
 (config-radius-server)#address ipv4 10.10.10.254
 (config-radius-server)#key MyRadiusPassword
 
-
-
 (config-sg-radius)#server name SecureLogin
 (config-sg-radius)#sever name SecureLoginTACACS+
+
+(config-std-nacl)#permit host 192.168.10.254
 
 
 
