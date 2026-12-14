@@ -19,3 +19,6 @@ Do this if the router or swtich is scolling down to much
 and you want to be able to see the output in small bytes 
 
 ------------------
+(config)#int range g0/0/0-2
+
+This selects all the gigabit Ethernet faces on a Cisco 4321 router

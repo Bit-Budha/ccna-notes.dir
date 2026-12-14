@@ -1,0 +1,96 @@
+----Concepts/Acronyms----
+
+Link State Routing Protocol = 
+
+Distance Vector Link State = 
+
+Routing-by-rumor/Network Gossip = Routers in a AS getting updates via other routers, who got the update from other routers.
+
+EIGRP = Enhanced Interior Gateway Routing Protocol = classless, distance vector link state, autonomous system, subnet mask, depends on RTP 
+
+EIGRP Update Packet = Contains route information, use reliable multicast when responding to metric and topology changes 
+
+EIGRP Query Packet = Sent when path to a network is lost, uses reliable multicast.
+
+EIGRP Reply Packet = Sent in response to query via the unicast method
+
+EIGRP Hello Packet = Used to discover EIGRP neighbor, uses unreliable mulicast, does not require acknowledgment
+
+EIGRP ACK Packet = Sent in response to an update and is always unicast.
+
+EIGRP Neighbor Table = Contains information on neighbor relationships, displays Hello transmit intervals and queue counts.
+
+EIGRP Topology Table = Stores the route advertisements received from each neighbor. All routes in the AS are stored in the topology table.
+
+EIGRP Route Table = Stores the routes that are currently in use to make local routing decisions. Anything in the routing table is considered a successor route.
+
+AS = Autonomous System = 
+
+RTP = Routing Transport Protocol = Uses Mulicast and Unicast, EIGRP depends on this to route between routers, proprietary Cisco,
+
+DUAL = Diffusing Update Algorithm = Helps EIGRP figure out backup routes, support VLSM, perform dynamic route recovery, query neighbors, and send our queries for alternate routes.
+
+Link State Routing Protocol = 
+
+Distance Vector Link State = 
+
+Routing-by-rumor/Network Gossip = Routers in a AS getting updates via other routers, who got the update from other routers.
+
+SRTP = Smooth round-trip timer = Part of the information held by the router in EIGRP
+
+RD/AD = Reported, Advertised Distance = Metric of remote network, Routing table of the neighbor. 
+
+FD = Feasible Distance = The best metric among path to the remote network, lowest FD wins 
+Neighbor Table = State information about adjacent neighbors, updates with new neighbors, stored in RAM 
+Topology Table = Populated by neighbor table, DUAL calculates loop free path, stored in RAM
+
+FS = Feasible Successor = Backup to the feasible distance, 
+Successor = Successful, best route to a remote network, lowest cost  to a destination, stored in the topology table
+1
+
+EIGRP Metrics 
+-Bandwidth 
+-Delay 
+-Load
+-Reliability 
+
+MTU = Maximum Transmission Unit = Used in EIGRP commands, not used in EIGRP metric calculations 
+
+Metric Association of K values 
+Constant   Metric 
+K1         Bandwidth (Be)
+K2         Load (utilization on path)
+K3         Delay (Dc)
+K4         Reliability(r)
+K5         MTU
+
+
+
+
+----Commands----
+#show ip eigrp topology
+#sh ip route
+#sh ip protocols
+#sh ip eigrp topology
+#sh ip eigrp topo | section 192.168.10.0
+#sh ip route 192.168.10.0
+
+(config)#router eigrp 20
+(config)#router eigrp Todd
+(config)#router eigrp ? 
+
+(config-if)no bandwidth 
+
+(config-router)#netowork 172.16.0.0
+(config-router)#network 10.0.0.0
+(config-router)#address-family ipv4 autonomous-system 20
+(config-router)#maximum-paths ?
+(config-router)#metric maximum-hops ?
+
+
+
+
+
+
+
+
