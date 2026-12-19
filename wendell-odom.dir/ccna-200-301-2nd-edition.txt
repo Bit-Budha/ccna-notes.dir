@@ -1,0 +1,57 @@
+----------Simulators----------
+
+Cisco Packet Tracer 
+Pearson Network Simulator guides you more.
+CML PE = Cisco Modeling Labs Personal Edition, real IOS
+GNS3
+EVE-NG
+
+---------Websites--------
+www.certskills.com/ptinstall
+www.cisco.com/go/cml
+learningnetwork.cisco.com
+gns3.com
+eve-ng.net
+learning.oreilly.com
+www.ciscopress.com
+www.cisco.com/go/ccna
+learningnetwork.cisco.com = CLN = Cisco Learning Academy 
+
+--------Commands--------
+#show ip ospf neighbors
+#show ip route
+#show ip ospf interfaces 
+
+---------Acronyms--------
+DIKTA = Do I know this already
+PTP = Pearson Test Prep
+
+----------Concepts----------
+Ethernet
+IPv4
+IPv6
+
+----------Things to do---------  
+Get set up with pearson test prep
+Get set up with the companison site 
+
+---------Part  1 Introduction to Networking--------
+TCP/IP
+LAN = Local-Area Networks
+WAN = Wide-Area Networks
+OS = Operating System 
+Network Models =Similar to  Architectural plans for buildings
+IT = Information Technology
+CATV = Cable TV
+SOHO = Small Office/Home Office 
+IBM = 
+SNA = Systems Network Architecture = Cisco proprietary precursor to TCP/IP
+ISO = International Organization for Standardization 
+OSI = Open Systems Interconnection 
+DOD = Department of Defense 
+RFC = Request For Comments = Used to define a protocol 
+IEEE = Institute of Electrical and Electronics Engineers
+
+
+
+
