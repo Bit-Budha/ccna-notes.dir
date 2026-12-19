@@ -75,9 +75,12 @@ K5         MTU
 #sh ip eigrp topo | section 192.168.10.0
 #sh ip route 192.168.10.0
 
+
 (config)#router eigrp 20
 (config)#router eigrp Todd
 (config)#router eigrp ? 
+
+(config)#ipv6 router eigrp as
 
 (config-if)no bandwidth 
 

@@ -1,0 +1,12 @@
+OSPF = Open Shortest Path First = Open Standard = Link State = Bandwidth Metric = Dijkstra = Most popular routing protocol
+RIP = 
+RIPv1
+RIPv2 
+VLSM = Variable Length Subnet Mask
+CIDR = Clasfull Inter Domain Routing 
+Dijkstra Algorithm
+Bellman-Ford Algorithm
+ABR = Area Border Router = A router that connects to the backbone area within an AS 
+AS = Autonomous System 
+ASBR = Autonomous system boundary router
+
