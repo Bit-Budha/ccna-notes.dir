@@ -8,5 +8,89 @@ Dijkstra Algorithm
 Bellman-Ford Algorithm
 ABR = Area Border Router = A router that connects to the backbone area within an AS 
 AS = Autonomous System 
-ASBR = Autonomous system boundary router
+ASBR = Autonomous system boundary router = The router that connects the AS 
+
+-OSPF Terminology-
+
+Link = A network or or router interface assigned to any given network.
+
+RID = Router ID = An IP Address used to identify the router.
+
+Neighbor = Two or more routers that have an interface on a common network.
+
+Area ID = 
+
+Stub Area Flag = 
+
+Authentication password =
+
+Hello and Dead intervals =
+
+Adjacency = A relationship between two OSPF routers that permit the direct exchange of route updates.
+
+DR = Designated Router = Elected whenever OSPF routers are connected in the same broadcast network. Highest priority router wins the election.
+
+BDR = Backup Designated Router = A hot standby for the DR.
+
+Hello protocol = OSPF protocol that provides dynamic neighbor discovery and maintains neighbor relationships. This and LSA build the topological database. Mulitcast 224.0.0.5
+
+Neighbor database = A list of all OSPF routers for which hello packets hae been seen. 
+
+Topological database = Information form all of the LSA packets that have been received for an area. Dijkstra algorithm.
+---
+LSA = Link State Advertisement = An OSPF data packet containing link-state and routing information that's shared among OSPF routers. 
+
+OSPF Area = A grouping of contiguous networks and routers.
+Braodcast (multi-access) = Allows multiple devices to connect or access the same network, Ethernet is Broadcast 
+
+NBMA = Nonbroadcast multi-access = Allow multi-acess without broadcast ability like Ethernet. Frame Relay, X.25, ATM are NBMA
+
+Frame Relay = 
+
+X.25 = 
+
+ATM = Asynchronous Transfer Mode =
+
+Point-to-point = Direct connection between two routers that provide a single communication path.
+
+Point-to-multipoint  = Series of  connections between a single interface on noe router and multiple destination routers.
+
+
+-OSPF Operation-
+
+Neighbor and adjacency initialization = Router allocates memory for this
+224.0.0.5 address used.
+
+LSA flooding = Method to share routing information via LSU, shared with all OSPF routers in the area. 
+
+LSU = Link State Updates =
+
+SPF = Shortest Path First = Metric or cost of each potential path to a network.
+
+SPF tree calculation = The router is the root, the other networks are the branches and leafs.
+
+LSA update multicast addresses
+244.0.0.5 = AllSPFRouters = Point-to-point
+224.0.0.6 = AllDRouters = Broacast 
+Point-to-multipoint
+
+-OSPF Metrics-
+
+OSPF Cost = Associated with every outgoing interface, including SPF Tree, Sum of the outgoing interfaces along the path.
+
+RFC 2338 = Defines OSPF cost.
+
+---------Commands---------
+#ip ospf
+
+(Config)#router ospf ? = First command to activate OSPF on a router.
+
+
+
+
+
+
+
+
+
 
