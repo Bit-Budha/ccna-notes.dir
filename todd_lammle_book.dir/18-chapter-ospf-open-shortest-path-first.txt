@@ -14,7 +14,7 @@ ASBR = Autonomous system boundary router = The router that connects the AS
 
 Link = A network or or router interface assigned to any given network.
 
-RID = Router ID = An IP Address used to identify the router.
+RID = Router ID = An IP Address used to identify the router, helps advertise routes and is used to elect the DR and BDR.
 
 Neighbor = Two or more routers that have an interface on a common network.
 
@@ -80,14 +80,36 @@ OSPF Cost = Associated with every outgoing interface, including SPF Tree, Sum of
 
 RFC 2338 = Defines OSPF cost.
 
+------------
+OSPF areas can be 0 to 4.2 billion 
+Process ID can be 1 to 65, 535
+
+Wildcard mask
+0 = octet in the network must match exactly
+255 = does not care about the octet in the network number
+
+/28 is a block size of 16
+/29 = 255.255.255.248 = Block size 8 = Wildcard 7
+/30 is a block size of 4
+
+Loopback interface = Logical virtual interfaces 
+
+
+
 ---------Commands---------
 #ip ospf
+#sh ip ospf
+#int loopback 0
 
 (Config)#router ospf ? = First command to activate OSPF on a router.
+(config)#no router rip = 
+
+(config-router)#network 10.0.0.0 0.255.255.255. area ?
+(config-router)#default-information originate 
 
 
-
-
+--------Anecdotes--------
+He said don't even take you can't configure OSPF with the IP Address, slash notation, subnet, mask and wild card.
 
 
 
