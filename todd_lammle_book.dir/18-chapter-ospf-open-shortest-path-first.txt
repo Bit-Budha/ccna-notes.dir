@@ -91,28 +91,30 @@ Wildcard mask
 /28 is a block size of 16
 /29 = 255.255.255.248 = Block size 8 = Wildcard 7
 /30 is a block size of 4
+/32 = 255.255.255.255
 
 Loopback interface = Logical virtual interfaces 
 
+ADV Router = ???
 
+LLS = Link State Signaling = 
 
 ---------Commands---------
 #ip ospf
 #sh ip ospf
+#sh ip ospf database
+#sh ip ospf int g/0/0/0
 #int loopback 0
+#sh ip ospf neighbor
 
 (Config)#router ospf ? = First command to activate OSPF on a router.
 (config)#no router rip = 
 
 (config-router)#network 10.0.0.0 0.255.255.255. area ?
 (config-router)#default-information originate 
-
+(config-router)#router-id 223.255.255.255.254
+(config-router)#do clear ip ospf process 
 
 --------Anecdotes--------
 He said don't even take you can't configure OSPF with the IP Address, slash notation, subnet, mask and wild card.
-
-
-
-
-
 
